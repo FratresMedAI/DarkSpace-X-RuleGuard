@@ -1,6 +1,6 @@
 # DarkSpace X RuleGuard
 
-<image-card alt="Python 3.11" src="https://img.shields.io/badge/python-3.11-%233776AB.svg" ></image-card> <image-card alt="License Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" ></image-card> <image-card alt="Docker" src="https://img.shields.io/badge/Docker-ready-blue.svg" ></image-card>
+![Python 3.12](https://img.shields.io/badge/python-3.12-%233776AB.svg) ![License Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg) ![Docker](https://img.shields.io/badge/Docker-ready-blue.svg)
 
 **Offline-first HTTP classifier for agentic customer-support transcripts.**  
 Combines deterministic rule scoring with a lightweight CPU semantic gate (sentence-transformers MiniLM). Designed for **reproducibility**: fixed dependencies, declarative Dockerfile, **no network calls on the classification hot path**.
