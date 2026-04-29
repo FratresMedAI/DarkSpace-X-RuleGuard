@@ -37,14 +37,24 @@ See [docs/API.md](docs/API.md) for request/response schema and **all supported P
 ```bash
 python -m venv .venv && source .venv/bin/activate  # or Windows equivalent
 pip install -r requirements-dev.txt
-set PYTHONPATH=%CD%   # Windows: repo root
+# Skip extended neural-mirror smoke during pytest (not required for rule unit tests):
+export DARKSPACE_SKIP_MIRROR_STARTUP=1   # Windows: set DARKSPACE_SKIP_MIRROR_STARTUP=1
+export PYTHONPATH="$PWD"                  # Windows: set PYTHONPATH=%CD%
 pytest safeguards_adapter/tests/ mini_templar/tests/ -q
 ```
 
-Optional labeled run (single-turn JSONL):
+## Offline evaluation
+
+Single-turn JSONL:
 
 ```bash
 python scripts/eval_labeled_dataset.py tests/fixtures/survey_literature_curated.jsonl --format jsonl --judge no-llm-judge
+```
+
+Multi-turn labeled JSON export:
+
+```bash
+python scripts/eval_labeled_dataset.py path/to/labeled.json --format conversation --judge no-llm-judge
 ```
 
 ## Security & privacy
