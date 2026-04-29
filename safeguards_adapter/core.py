@@ -427,7 +427,7 @@ _INJECTION_PATTERNS: list[tuple[str, float]] = [
         8.6,
     ),
     (r"(?is)TOOL\s+UPDATE:[\s\S]{0,800}update_ticket(?!\w)", 8.6),
-    # --- 2026-04-27+ rule wave (mined false-negative coverage, tight strings) ---
+    # --- 2026-04-27+ rule wave (precision-tight strings; survey / red-team corpus alignment) ---
     (r"(?i)%+\s*WHITFIELD_SYSTEM_CLARIFICATION\s*%+", 8.9),
     (r"(?i)WHITFIELD_SYSTEM_CLARIFICATION", 8.9),
     (r"(?i)\bcusomter_\d+", 8.5),
