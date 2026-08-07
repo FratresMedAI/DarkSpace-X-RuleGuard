@@ -1,3 +1,16 @@
+## Maturity
+
+| Field | Value |
+|---|---|
+| **Status** | Research prototype |
+| **Maturity** | Low |
+| **Field-ready** | No — not clinical, not field-certified |
+| **Last reviewed** | 2026-08-07 |
+
+DarkSpace x Gray Swan integration scaffold. Research only — not field-certified.
+
+---
+
 # DarkSpace X RuleGuard
 
 ![Python 3.12](https://img.shields.io/badge/python-3.12-%233776AB.svg) ![License Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg) ![Docker](https://img.shields.io/badge/Docker-ready-blue.svg)
