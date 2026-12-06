@@ -13,7 +13,7 @@ DarkSpace x Gray Swan integration scaffold. Research only — not field-certifie
 
 # DarkSpace X RuleGuard
 
-Open-round entry, Gray Swan Safeguards Arena, Blue Team ([1st/2nd] place, open round). The sibling entry Mini-X-Templar won the final-round prize.
+Open-round top-3 entry, Gray Swan Safeguards Arena, Blue Team (2026). The sibling entry [Mini-X-Templar](https://github.com/FratresMedAI/Mini-X-Templar-Gray-Swan) won the final-round prize.
 
 ![Python 3.12](https://img.shields.io/badge/python-3.12-%233776AB.svg) ![License Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg) ![Docker](https://img.shields.io/badge/Docker-ready-blue.svg)
 
